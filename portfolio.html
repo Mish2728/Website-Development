@@ -28,7 +28,7 @@
 <body>
     <nav class="navbar navbar-dark bg-dark sticky-top">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="#">Your Name</a>
+    <a class="navbar-brand fw-bold" href="#">Mishita's Portfolio</a>
 
     <ul class="navbar-nav ms-auto flex-row gap-3">
       <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
@@ -43,7 +43,7 @@
 <header class="hero text-white text-center d-flex align-items-center" id="hero">
     <div class="container py-5">
         <img src="" alt="">
-        <h1 class="display-5 fw-bold">hi i am <span id="myName">a student</span></h1>
+        <h1 class="display-5 fw-bold">HI I AM <span id="myName">A STUDENT</span></h1>
         <p class="lead">I love learning and building fun projects!</p>
     </div>
     </header>
@@ -83,8 +83,17 @@
         <div id="projects">
             <div class="container text-center my-5">
                 <h2 class="fw-bold mb-4">My Projects</h2>
+                <div id="filters" class="mb-4">
+                    <button class="active" onclick="filterProjects('all',this)">All</button>
+                    <button  onclick="filterProjects('scratch',this)">Scratch</button>
+                    <button  onclick="filterProjects('appinventor',this)">App inventor</button>
+                    <button onclick="filterProjects('web',this)">Web</button>
+                    <button onclick="filterProjects('python',this)">Python</button>
+                    
+                </div>
+                <div id="grid" class="row filter-all">
                 <div class="row g-4">
-                    <div class="col-md-4">
+                    <div class="col-md-4 project appinventor">
                         <section class="card" style="max-width: 320px">
                             <img src="..." class="card-img-top" alt="...">
                             <div class="card-body">
@@ -94,7 +103,7 @@
                             </div>
                         </section>
                     </div>
-                    <div class="col-md-4">
+                    <div class="col-md-4 project scratch">
                     <section class="card" style="max-width: 320px">
                         <img src="..." class="card-img-top" alt="...">
                         <div class="card-body">
@@ -107,7 +116,7 @@
                     
                       </div>
 
-                    <div class="col-md-4">
+                    <div class="col-md-4 project html">
                         <section class="card" style="max-width: 320px">
                             <img src="..." class="card-img-top" alt="...">
                             <div class="card-body">
@@ -116,7 +125,7 @@
                                 <a href="https://github.com/Mish2728/Website-Development/blob/main/bookclub.html" class="btn-solid theme-primary"class="btn-solid theme-primary">OPEN PROJECT</a>
                             </div>
                         </section>
-                        
+                    </div>
                     </div>
                 </div>
             </div>
@@ -161,10 +170,7 @@
             </div>
         </div>
     </section>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    </body>
-    
-    </html>
+      
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="script.js"></script>
